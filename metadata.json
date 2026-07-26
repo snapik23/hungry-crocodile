@@ -1,0 +1,6 @@
+{
+  "name": "Hungry Crocodile - Drag the Numbers",
+  "description": "Interactive Montessori math game where kids count objects, drag numbers into target boxes, and feed the hungry crocodile by selecting the correct comparison symbol.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
